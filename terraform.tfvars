@@ -1,0 +1,13 @@
+region                     = "ap-south-1"
+subnet_ids                 = ["subnet-0e2a3f5b973e6c589", "subnet-0375ebd0f9d92fabf"]
+allocated_storage          = 20
+db_engine                  = "postgres"
+db_engine_version          = "18.2"
+db_instance_class          = "db.t3.micro"
+db_name                    = "mydatabase"
+db_username                = "mahendra"
+db_password                = "root123456"
+db_engine_pggroup          = "18.1"
+db_backup_retention_period = 7
+db_backup_window           = "03:00-04:00"
+db_maintenance_window      = "sat:22:00-sat:22:00"
